@@ -1,0 +1,35 @@
+{
+  "bindings": [
+    {
+      "members": [
+        "serviceAccount:service-224801097612@gcp-sa-artifactregistry.iam.gserviceaccount.com"
+      ],
+      "role": "roles/artifactregistry.serviceAgent"
+    },
+    {
+      "members": [
+        "user:sitesafetyservices121@gmail.com"
+      ],
+      "role": "roles/billing.projectManager"
+    },
+    {
+      "members": [
+        "serviceAccount:service-224801097612@gcp-sa-cloudaicompanion.iam.gserviceaccount.com"
+      ],
+      "role": "roles/cloudaicompanion.serviceAgent"
+    },
+    {
+      "members": [
+        "serviceAccount:224801097612@cloudbuild.gserviceaccount.com"
+      ],
+      "role": "roles/cloudbuild.builds.builder"
+    },
+    {
+      "role": "roles/owner",
+      "members": [
+        "user:sitesafetyservices121@gmail.com"
+      ]
+    }
+  ]
+}
+
